@@ -21,7 +21,7 @@ This project focuses on the design and simulation of a high-frequency DC–DC co
 ## 📁 Files Included
 - Simulink model (.slx)  
 - Output waveforms (images)  
-- Project report (if any)
+- Project report 
 
 ## 🚀 Key Learnings
 - Advantages of GaN devices in high-frequency applications  
